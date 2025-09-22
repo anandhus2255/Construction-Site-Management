@@ -1,0 +1,43 @@
+.nav1 {
+    width:100%;
+    height: 70px;
+    background-color:lightskyblue;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font: size 40px;
+    box-shadow: 10px 0px 8px 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.heading {
+    width: 70%;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: 15px;
+}
+.supplier {
+    width: 350px;
+            height: 350px;
+            background-color:transparent;
+            border-color: antiquewhite;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            box-shadow:5px 0px 8px 0px;
+            margin-bottom: 30px;
+}
+.login-container {
+    width:100%;
+    height:100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-image:url(image2.png)
+}
+table,th,td{
+    border: 1px solid black;
+    background-color: white;
+}

@@ -1,0 +1,203 @@
+/* Reset and basic setup */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: url('./image.png') no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    height: 100vh;
+    color: #fff;
+}
+
+/* Sidebar styling */
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.85);
+    padding: 30px 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 2px 0 8px rgba(0,0,0,0.5);
+}
+
+.sidebar .heading {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 40px;
+    text-align: center;
+    letter-spacing: 1.2px;
+}
+
+.sidebar ul {
+    list-style: none;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar ul li {
+    margin-bottom: 20px;
+}
+
+.sidebar ul li a {
+    color: #ffffffcc;
+    text-decoration: none;
+    padding: 12px 18px;
+    display: block;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.sidebar ul li a:hover,
+.sidebar ul li a:focus {
+    background-color: #007bff;
+    color: #fff;
+    outline: none;
+}
+
+/* Main content wrapper */
+.form-container {
+    margin-left: 270px; /* Sidebar width + gap */
+    padding: 40px 30px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow-y: auto;
+}
+
+/* Form styling */
+.add_request {
+    background-color: rgba(255, 255, 255, 0.15);
+    padding: 30px 25px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    color: #fff;
+    backdrop-filter: blur(8px);
+}
+
+.add_request h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 1.6rem;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 0.05em;
+}
+
+.add_request label {
+    display: block;
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.add_request .box,
+.add_request select {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    background-color: rgba(255, 255, 255, 0.9);
+    color: #222;
+    transition: box-shadow 0.3s ease;
+}
+
+.add_request .box:focus,
+.add_request select:focus {
+    outline: none;
+    box-shadow: 0 0 8px 2px #007bff;
+}
+
+/* Button styling */
+.report {
+    width: 100%;
+    padding: 14px 0;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    font-size: 1.1rem;
+    font-weight: 700;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    letter-spacing: 0.05em;
+}
+
+.report:hover,
+.report:focus {
+    background-color: #0056b3;
+    outline: none;
+}
+
+/* Requests table container */
+.table-container {
+    margin-top: 50px;
+    width: 100%;
+    max-width: 900px;
+    background: rgba(0,0,0,0.6);
+    border-radius: 12px;
+    padding: 20px 25px;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.5);
+}
+
+.table-container h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-weight: 700;
+    font-size: 1.5rem;
+    text-align: center;
+    letter-spacing: 0.05em;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #fff;
+    font-size: 1rem;
+}
+
+thead tr {
+    background-color: #007bff;
+}
+
+thead th {
+    padding: 12px 15px;
+    font-weight: 700;
+    text-align: left;
+    border-bottom: 3px solid #0056b3;
+}
+
+tbody tr {
+    background-color: rgba(255, 255, 255, 0.1);
+    transition: background-color 0.3s ease;
+}
+
+tbody tr:hover {
+    background-color: rgba(0, 123, 255, 0.4);
+}
+
+tbody td {
+    padding: 12px 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+p {
+    text-align: center;
+    font-size: 1.1rem;
+    color: #eee;
+    margin-top: 30px;
+}
